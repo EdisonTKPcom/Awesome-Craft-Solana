@@ -82,7 +82,7 @@ pie showData
 
 ## SDKs and frameworks
 
-- [Anchor](https://github.com/coral-xyz/anchor) - The Anchor framework for writing, testing and deploying Solana programs. ![Stars](https://img.shields.io/github/stars/coral-xyz/anchor?style=flat-square&label=%E2%AD%90)
+- [Anchor](https://github.com/otter-sec/anchor) - The Anchor framework for writing, testing and deploying Solana programs. ![Stars](https://img.shields.io/github/stars/otter-sec/anchor?style=flat-square&label=%E2%AD%90)
 - [Solana Kit](https://github.com/anza-xyz/kit) - The official TypeScript SDK published as @solana/kit, the current recommended JavaScript client from Anza, intended to succeed web3.js 1.x for new work. ![Stars](https://img.shields.io/github/stars/anza-xyz/kit?style=flat-square&label=%E2%AD%90)
 - [solana-web3.js](https://github.com/solana-foundation/solana-web3.js) - The solana-web3.js JavaScript client. Newer work is encouraged to evaluate @solana/kit; confirm which major version and package name you depend on. ![Stars](https://img.shields.io/github/stars/solana-foundation/solana-web3.js?style=flat-square&label=%E2%AD%90)
 
@@ -93,7 +93,7 @@ pie showData
 ## Explorers and tooling
 
 - [Solana CLI and programs docs](https://solana.com/docs) - Official Solana developer documentation, a reference rather than a single installable tool.
-- [Solana Explorer](https://github.com/solana-labs/explorer) - The open-source Solana Explorer UI historically published by Solana Labs. Confirm that the repository is still the maintained explorer source before deploying it. ![Stars](https://img.shields.io/github/stars/solana-labs/explorer?style=flat-square&label=%E2%AD%90)
+- [Solana Explorer](https://github.com/solana-foundation/explorer) - The open-source Solana Explorer UI historically published by Solana Labs. Confirm that the repository is still the maintained explorer source before deploying it. ![Stars](https://img.shields.io/github/stars/solana-foundation/explorer?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
 
